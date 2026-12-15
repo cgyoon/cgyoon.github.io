@@ -329,6 +329,7 @@ a:hover {
 /* ------------------ scroll 3 ------------------ */
 
 .dg {
+	overflow-x: hidden;
 	overflow-y: hidden;
 }
 
