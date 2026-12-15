@@ -48,6 +48,18 @@
 	z-index: 99;
 }
 
+.two {
+	display: flex;
+}
+
+.two iframe {
+  border: none;
+  display: block; /* 인라인 요소 하단 미세 여백 제거 */
+  width: 50vw;
+  height: 100vh;
+}
+
+
 section {
 	width: 100vw;
 	white-space: nowrap;
