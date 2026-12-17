@@ -432,11 +432,20 @@ a:hover {
 	left: -50%;
 /*	border: 5px solid red;*/
 	transform: rotate(-45deg);
+	transform-origin: 32% 45%;
 	width: 200dvw;
-	height: 200dvh;
+	height: 300dvh;
 	overflow: hidden;
 	display: flex;
 	align-items: center;
+}
+
+@media screen and (max-width: 1500px) {
+
+	.dg .outline {
+			transform-origin: 30% 40%;
+/*			background-color: green;*/
+	}
 }
 
 @media screen and (max-width: 1000px) {
@@ -450,20 +459,21 @@ a:hover {
 		left: -50%;
 /*		border: 5px solid red;*/
 		transform: rotate(-45deg);
+		transform-origin: -5% 50%;
 		width: 200dvw;
-		height: 200dvh;
+/*		height: 250dvh;*/
 /*		overflow: hidden;*/
 	}
 
 	.dg .kr {
 		top: 30%;
 		width: 100dvw;
-		height: 120dvh;
+		height: 240dvh;
 		flex-direction: row;
 		justify-content: flex-start;
 		margin-right: -5px;
-/*		border: 5px solid green;*/
-overflow-x: hidden;
+	/*		border: 5px solid green;*/
+	overflow-x: hidden;
 	}
 
 	.dg .kr article {
