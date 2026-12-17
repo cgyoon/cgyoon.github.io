@@ -1301,7 +1301,7 @@ display: none;
 		overflow-y: auto;
 	}
 
-	.sero article:nth-child(19),
+/*	.sero article:nth-child(19),
 	.sero article:nth-child(20), 
 	.sero article:nth-child(21),
 	.sero article:nth-child(22), 
@@ -1316,7 +1316,7 @@ display: none;
 	.sero article:nth-child(31),
 	.sero article:nth-child(32) {
 		display: none;
-	}
+	}*/
 
 	.garo article:nth-child(1),
 	.garo article:nth-child(2),
