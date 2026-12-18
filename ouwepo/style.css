@@ -987,7 +987,7 @@ display: none;
 
 .wd .btm {
 	bottom: 0;
-	writing-mode: horizontal-bt;
+	flex-direction: column-reverse;
 }
 
 .wd .top article,
