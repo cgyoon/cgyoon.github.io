@@ -459,7 +459,7 @@ a:hover {
 		left: -50%;
 /*		border: 5px solid red;*/
 		transform: rotate(-45deg);
-		transform-origin: -5% 50%;
+		transform-origin: 10% 40%;
 		width: 200dvw;
 /*		height: 250dvh;*/
 /*		overflow: hidden;*/
